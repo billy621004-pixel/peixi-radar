@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:02:15",
+ "generated_at": "2026-12-11T03:43:27",
  "dividends": [
   {
    "code": "00907",
@@ -463,11 +463,11 @@
    "ex_date": "2026-12-14",
    "record_date": "2026-12-20",
    "pay_date": "2027-01-05",
-   "amount": null,
+   "amount": 0.133,
    "year_roc": "115",
    "fill": null,
    "ref_close": 11.07,
-   "yield_pct": null
+   "yield_pct": 1.2
   },
   {
    "code": "00940",
