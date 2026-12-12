@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T03:43:27",
+ "generated_at": "2026-12-12T03:36:28",
  "dividends": [
   {
    "code": "00907",
@@ -127,11 +127,11 @@
    "ex_date": "2026-12-16",
    "record_date": "2026-12-22",
    "pay_date": "2027-01-12",
-   "amount": null,
+   "amount": 1.35,
    "year_roc": "115",
    "fill": null,
    "ref_close": 39.79,
-   "yield_pct": null
+   "yield_pct": 3.39
   },
   {
    "code": "00896",
@@ -439,11 +439,11 @@
    "ex_date": "2026-12-15",
    "record_date": "2026-12-21",
    "pay_date": "2027-01-06",
-   "amount": null,
+   "amount": 0.12,
    "year_roc": "115",
    "fill": null,
    "ref_close": 18.17,
-   "yield_pct": null
+   "yield_pct": 0.66
   },
   {
    "code": "00962",
@@ -451,11 +451,11 @@
    "ex_date": "2026-12-15",
    "record_date": "2026-12-21",
    "pay_date": "2027-01-06",
-   "amount": null,
+   "amount": 0.02,
    "year_roc": "115",
    "fill": null,
    "ref_close": 11.5,
-   "yield_pct": null
+   "yield_pct": 0.17
   },
   {
    "code": "00401A",
