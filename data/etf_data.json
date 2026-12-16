@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:49:40",
+ "generated_at": "2026-12-16T19:59:46",
  "dividends": [
   {
    "code": "00406A",
@@ -11,6 +11,30 @@
    "year_roc": "115",
    "fill": null,
    "ref_close": 5.92,
+   "yield_pct": null
+  },
+  {
+   "code": "00939",
+   "name": "統一台灣高息動能",
+   "ex_date": "2027-01-04",
+   "record_date": "2027-01-10",
+   "pay_date": "2027-01-26",
+   "amount": null,
+   "year_roc": "115",
+   "fill": null,
+   "ref_close": 19.92,
+   "yield_pct": null
+  },
+  {
+   "code": "00984D",
+   "name": "主動聯博全球非投",
+   "ex_date": "2027-01-04",
+   "record_date": "2027-01-10",
+   "pay_date": "2027-01-26",
+   "amount": null,
+   "year_roc": "115",
+   "fill": null,
+   "ref_close": 9.52,
    "yield_pct": null
   },
   {
@@ -55,11 +79,11 @@
    "ex_date": "2026-12-18",
    "record_date": "2026-12-26",
    "pay_date": "2027-01-13",
-   "amount": null,
+   "amount": 1.55,
    "year_roc": "115",
    "fill": null,
    "ref_close": 27.88,
-   "yield_pct": null
+   "yield_pct": 5.56
   },
   {
    "code": "00710B",
@@ -16630,7 +16654,7 @@
   {
    "source": "https://www.twse.com.tw/zh/ETFortune/dividendList?stkNo=&startDate=2025&endDate=2026",
    "ok": true,
-   "rows": 895
+   "rows": 897
   },
   {
    "source": "twse daily close",
