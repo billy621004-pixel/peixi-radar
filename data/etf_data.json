@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-15T07:52:42",
+ "generated_at": "2026-12-16T04:49:40",
  "dividends": [
+  {
+   "code": "00406A",
+   "name": "主動中信台灣收益",
+   "ex_date": "2027-01-04",
+   "record_date": "2027-01-10",
+   "pay_date": "2027-01-28",
+   "amount": null,
+   "year_roc": "115",
+   "fill": null,
+   "ref_close": 5.92,
+   "yield_pct": null
+  },
   {
    "code": "00907",
    "name": "永豐優息存股",
@@ -55,11 +67,11 @@
    "ex_date": "2026-12-17",
    "record_date": "2026-12-23",
    "pay_date": "2027-01-14",
-   "amount": null,
+   "amount": 0.39,
    "year_roc": "115",
    "fill": null,
    "ref_close": 18.98,
-   "yield_pct": null
+   "yield_pct": 2.05
   },
   {
    "code": "00711B",
@@ -67,11 +79,11 @@
    "ex_date": "2026-12-17",
    "record_date": "2026-12-23",
    "pay_date": "2027-01-14",
-   "amount": null,
+   "amount": 0.2,
    "year_roc": "115",
    "fill": null,
    "ref_close": 15.53,
-   "yield_pct": null
+   "yield_pct": 1.29
   },
   {
    "code": "00712",
@@ -79,11 +91,11 @@
    "ex_date": "2026-12-17",
    "record_date": "2026-12-23",
    "pay_date": "2027-01-14",
-   "amount": null,
+   "amount": 0.195,
    "year_roc": "115",
    "fill": null,
    "ref_close": 6.85,
-   "yield_pct": null
+   "yield_pct": 2.85
   },
   {
    "code": "00929",
@@ -91,11 +103,11 @@
    "ex_date": "2026-12-17",
    "record_date": "2026-12-23",
    "pay_date": "2027-01-14",
-   "amount": null,
+   "amount": 0.38,
    "year_roc": "115",
    "fill": null,
    "ref_close": 21.68,
-   "yield_pct": null
+   "yield_pct": 1.75
   },
   {
    "code": "00404A",
@@ -105,7 +117,9 @@
    "pay_date": "2027-01-11",
    "amount": 0.3,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 7.24,
    "yield_pct": 4.14
   },
@@ -117,7 +131,9 @@
    "pay_date": "2027-01-12",
    "amount": 0.12,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 24.69,
    "yield_pct": 0.49
   },
@@ -129,7 +145,9 @@
    "pay_date": "2027-01-12",
    "amount": 1.35,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 36.82,
    "yield_pct": 3.67
   },
@@ -141,7 +159,9 @@
    "pay_date": "2027-01-13",
    "amount": 0.3,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 20.59,
    "yield_pct": 1.46
   },
@@ -153,7 +173,9 @@
    "pay_date": "2027-01-12",
    "amount": 0.125,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 16.05,
    "yield_pct": 0.78
   },
@@ -165,7 +187,9 @@
    "pay_date": "2027-01-13",
    "amount": 0.6,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 27.34,
    "yield_pct": 2.19
   },
@@ -177,7 +201,9 @@
    "pay_date": "2027-01-13",
    "amount": 1.25,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 25.96,
    "yield_pct": 4.82
   },
@@ -189,7 +215,9 @@
    "pay_date": "2027-01-06",
    "amount": 0.8,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 19.39,
    "yield_pct": 4.13
   },
@@ -201,7 +229,9 @@
    "pay_date": "2027-01-13",
    "amount": 1.9,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 25.8,
    "yield_pct": 7.36
   },
@@ -213,7 +243,9 @@
    "pay_date": "2027-01-13",
    "amount": 0.4,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 24.41,
    "yield_pct": 1.64
   },
@@ -225,7 +257,9 @@
    "pay_date": "2027-01-06",
    "amount": 0.22,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 17.51,
    "yield_pct": 1.26
   },
@@ -237,7 +271,9 @@
    "pay_date": "2027-01-13",
    "amount": 0.109,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 17.69,
    "yield_pct": 0.62
   },
@@ -249,7 +285,9 @@
    "pay_date": "2027-01-13",
    "amount": 0.097,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 14.59,
    "yield_pct": 0.66
   },
@@ -261,7 +299,9 @@
    "pay_date": "2027-01-13",
    "amount": 0.12,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 12.68,
    "yield_pct": 0.95
   },
@@ -273,7 +313,9 @@
    "pay_date": "2027-01-12",
    "amount": 0.06,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 11.28,
    "yield_pct": 0.53
   },
@@ -285,7 +327,9 @@
    "pay_date": "2027-01-13",
    "amount": 0.1,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 12.06,
    "yield_pct": 0.83
   },
@@ -297,7 +341,9 @@
    "pay_date": "2027-01-13",
    "amount": 0.08,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 12.76,
    "yield_pct": 0.63
   },
@@ -309,7 +355,9 @@
    "pay_date": "2027-01-13",
    "amount": 1.0,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 16.52,
    "yield_pct": 6.05
   },
@@ -321,7 +369,9 @@
    "pay_date": "2027-01-13",
    "amount": 0.22,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 22.11,
    "yield_pct": 1.0
   },
@@ -333,7 +383,9 @@
    "pay_date": "2027-01-12",
    "amount": 0.189,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 14.72,
    "yield_pct": 1.28
   },
@@ -345,7 +397,9 @@
    "pay_date": "2027-01-08",
    "amount": 0.19,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 16.03,
    "yield_pct": 1.19
   },
@@ -357,7 +411,9 @@
    "pay_date": "2027-01-12",
    "amount": 0.215,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 14.57,
    "yield_pct": 1.48
   },
@@ -369,7 +425,9 @@
    "pay_date": "2027-01-11",
    "amount": 0.16,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 19.3,
    "yield_pct": 0.83
   },
@@ -381,7 +439,9 @@
    "pay_date": "2027-01-13",
    "amount": 0.082,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 11.05,
    "yield_pct": 0.74
   },
@@ -393,7 +453,9 @@
    "pay_date": "2027-01-12",
    "amount": 0.052,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 9.68,
    "yield_pct": 0.54
   },
@@ -405,7 +467,9 @@
    "pay_date": "2027-01-12",
    "amount": 0.061,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 9.98,
    "yield_pct": 0.61
   },
@@ -417,7 +481,9 @@
    "pay_date": "2027-01-13",
    "amount": 0.074,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 15.31,
    "yield_pct": 0.48
   },
@@ -429,7 +495,9 @@
    "pay_date": "2027-01-13",
    "amount": 0.132,
    "year_roc": "115",
-   "fill": null,
+   "fill": {
+    "status": "no_price"
+   },
    "ref_close": 7.77,
    "yield_pct": 1.7
   },
@@ -16562,7 +16630,7 @@
   {
    "source": "https://www.twse.com.tw/zh/ETFortune/dividendList?stkNo=&startDate=2025&endDate=2026",
    "ok": true,
-   "rows": 894
+   "rows": 895
   },
   {
    "source": "twse daily close",
