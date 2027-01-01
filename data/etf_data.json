@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:00:39",
+ "generated_at": "2027-01-01T18:24:48",
  "dividends": [
   {
    "code": "0056",
@@ -16948,7 +16948,7 @@
  },
  "sources_log": [
   {
-   "source": "https://www.twse.com.tw/zh/ETFortune/dividendList?stkNo=&startDate=2025&endDate=2026",
+   "source": "https://www.twse.com.tw/zh/ETFortune/dividendList?stkNo=&startDate=2025&endDate=2027",
    "ok": true,
    "rows": 911
   },
